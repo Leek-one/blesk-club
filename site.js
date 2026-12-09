@@ -2,7 +2,7 @@
 {
   const head=document.querySelector('.site-head');
   if(head){const on=()=>head.classList.toggle('scrolled',scrollY>8);addEventListener('scroll',on,{passive:true});on()}
-  // Цвета линий метро для станций из афиши (пересадочные — несколько точек).
+  // Цвета линий метро для станций из афиши (пересадочные – несколько точек).
   const LINES={
     'Маяковская':['#2DBE2C'],'Китай-город':['#ED9121','#800080'],'Кропоткинская':['#EF161E'],'Курская':['#0078BE','#8D5B2D'],
     'Парк культуры':['#EF161E','#8D5B2D'],'ВДНХ':['#ED9121'],'Белорусская':['#2DBE2C','#8D5B2D'],'Пушкинская':['#800080'],
@@ -24,13 +24,13 @@
     return `<p class="host"><i style="background:${col}">${h[0]}</i>${h.includes(' и ')?'Придумали':'Придумала'} ${h}</p>`;
   };
   const short=e=>e.mo.slice(0,3).toLowerCase();
-  // Цена встречи: с подпиской — только внешние расходы (билет, материалы, бронь), гостье — вход + те же расходы.
-  const cost=e=>({sub:e.ext||0,guest:(e.gf||500)+(e.ext||0)});
+  // Цена встречи: с подпиской – только внешние расходы (билет, материалы, бронь), гостье – вход + те же расходы.
+  const cost=e=>({sub:e.ext||0,guest:((window.SPL||{}).guest||700)+(e.ext||0)});
   const priceHTML=e=>{const c=cost(e);return e.ext?`<b>${rub(c.sub)}</b><span>с подпиской · ${e.extL}</span><span>гостье ${rub(c.guest)}</span>`:`<b>В подписке</b><span>без доплаты</span><span>гостье ${rub(c.guest)}</span>`};
   const ticket=(e,o={})=>{
     const S=window.SPL||{dance:''};
     const btn=o.btn===false?'':`<a class="btn sm${o.solid?'':' line'}" href="${o.href||'afisha.html'}">${o.label||'Подробнее'}</a>`;
-    return `<article class="ev"><div class="d">${e.d}<small>${short(e)}, ${e.wd}</small></div><div><div class="tags"><span class="tag${e.ty===S.dance?' dance':''}">${e.ty}</span><span class="place">${pin}Место сообщим участницам</span></div><h3>${e.t}</h3><p>${e.desc}</p><p class="m">${e.time} · ${metro(e.m)}${e.self?` · на месте: ${e.self}`:''}</p>${host(e.host)}</div><div class="price">${priceHTML(e)}${o.extra||''}${btn}</div></article>`;
+    return `<article class="ev"><div class="d">${e.d}<small>${short(e)}, ${e.wd}</small></div><div><div class="tags"><span class="place">${pin}Место сообщим участницам</span></div><h3>${e.t}</h3><p>${e.desc}</p><p class="m">${e.time} · ${metro(e.m)}${e.self?` · на месте: ${e.self}`:''}</p>${host(e.host)}</div><div class="price">${priceHTML(e)}${o.extra||''}${btn}</div></article>`;
   };
   window.SPLU={rub,pin,metro,host,short,cost,ticket,gen:{'Декабрь':'декабря','Январь':'января','Февраль':'февраля','Март':'марта'}};
 }
