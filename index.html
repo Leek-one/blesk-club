@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Блеск — клуб</title>
+<meta name="claude:search" content="Сайт клуба «Блеск» для девушек, которые переехали в Москву: главное — танцевать и отдыхать спокойно своей женской компанией, без лишнего внимания. Ещё знакомства в кафе, книжный и speaking club, музеи и кино — встречи придумывают сами участницы. Розовая главная с чатом, диско-шаром, доской идей и голосованием, открытками, билетами встреч и двумя тарифами.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-head"><nav class="nav" aria-label="Основное меню">
+  <a class="logo" href="index.html" aria-current="page"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>Блеск</a>
+  <div class="links"><a href="#dance">Танцы</a><a href="afisha.html">Афиша</a><a href="#together">Как это устроено</a><a href="#partners">Партнёры</a><a href="join.html">Участие</a><a href="#faq">Вопросы</a></div>
+  <a class="btn sm" href="join.html#apply">Присоединиться</a>
+</nav></header>
+
+<section class="hero" id="hero">
+  <span class="tw" style="--x:3%;--y:14%;--s:16px;--c:#ff9fbf" aria-hidden="true"></span>
+  <span class="tw" style="--x:44%;--y:6%;--s:11px;--d:1.2s" aria-hidden="true"></span>
+  <span class="tw" style="--x:95%;--y:10%;--s:14px;--d:2s" aria-hidden="true"></span>
+  <span class="tw" style="--x:47%;--y:90%;--s:15px;--c:#ff9fbf;--d:.6s" aria-hidden="true"></span>
+  <span class="tw" style="--x:2%;--y:92%;--s:10px;--d:1.6s" aria-hidden="true"></span>
+  <div class="hgrid">
+    <div class="htext">
+      <h1 class="shine">Москва лучше вместе</h1>
+      <div class="hlead">
+        <p class="lead">«Блеск» — клуб для девушек, которые переехали в Москву и хотят найти своих. Танцуем и отдыхаем своей компанией — спокойно, без лишнего внимания. А ещё знакомимся в кафе, ходим в музеи и на кино и всё это придумываем сами.</p>
+        <div class="btns"><a class="btn" href="join.html#apply">Присоединиться</a><a class="btn line" href="#pick">Подобрать первую встречу</a></div>
+        <p class="nextline" id="nextline"><span>Ближайшая встреча — <b>сб, 12 декабря</b> · Новенькие: знакомство и обмен опытом · м. Маяковская</span></p>
+      </div>
+    </div>
+    <div class="chatbox">
+      <a class="float-tix" id="ftix" href="#dance"><span class="d">19<small>дек</small></span><b>Диско-вечер в блёстках</b><span>сб, 20:00 · м. Курская</span></a>
+      <div class="chat" id="chat">
+        <div class="chat-h"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg></i><div><b>Блеск · чат участниц</b><small>пример чата · планируем выходные</small></div></div>
+        <div class="feed" id="feed" role="log" aria-live="polite" aria-label="Сообщения чата">
+          <span class="day pop" style="--d:.2s">суббота</span>
+          <div class="msg pop" style="--d:.5s"><span class="av" style="background:#ffc9d9">А</span><p><small>Аня</small>Девочки, я в Москве третью неделю и ещё ни в одном музее не была<time>10:02</time></p></div>
+          <div class="msg pop" style="--d:1s"><span class="av" style="background:#ffe0cc">Л</span><p><small>Лиза</small>Давай со мной! Завтра утром иду на выставку, создала встречу в афише<time>10:04</time></p></div>
+          <span class="react pop" style="--d:1.4s"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 10.5S1 7.6 1 4.4A2.4 2.4 0 0 1 6 3a2.4 2.4 0 0 1 5 1.4C11 7.6 6 10.5 6 10.5z"/></svg>3</span>
+          <div class="tix pop" style="--d:1.8s"><b>Утро в музее и бранч</b><span>вс, 24 января · 10:30 · <span style="white-space:nowrap"><span class="mdots" aria-hidden="true"><i style="background:#EF161E"></i></span>м. Кропоткинская</span></span><span class="place" id="tixplace">Место сообщим участницам</span></div>
+          <div class="msg pop" style="--d:2.3s"><span class="av" style="background:#f8dea6">М</span><p><small>Мадина</small>А после бранч? Знаю место с лучшими сырниками<time>10:05</time></p></div>
+          <div class="typing pop" id="typing" style="--d:2.8s"><span><i></i><i></i><i></i></span><em id="who" style="font-style:normal">Аня печатает</em></div>
+        </div>
+      </div>
+      <div class="qr" id="qr" role="group" aria-label="Ответить в чате"><span>Ответь девочкам:</span><button type="button">Я с вами!</button><button type="button">А можно с подругой?</button><button type="button">Что надеть?</button></div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section style="padding:clamp(8px,2vw,24px) 0" id="dance">
+  <div class="dance" id="danceband">
+    <div class="spots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <span class="tw" style="--x:6%;--y:12%;--s:14px;--d:.4s" aria-hidden="true"></span>
+    <span class="tw" style="--x:92%;--y:16%;--s:12px;--c:#ff9fbf;--d:1.4s" aria-hidden="true"></span>
+    <span class="tw" style="--x:88%;--y:86%;--s:16px;--d:2.2s" aria-hidden="true"></span>
+    <div class="dance-in">
+      <button class="ball" id="ball" type="button" aria-label="Диско-шар: нажми, чтобы зажечь"><span class="ball-hint">нажми на шар</span></button>
+      <div>
+        <span class="tag">Главное в «Блеске»</span>
+        <h2 style="margin-top:14px">Танцуем спокойно — своей компанией</h2>
+        <p>Хочется выйти потанцевать, но не хочется, чтобы кто-то подходил и мешал? Когда нас много, мы просто танцуем вместе — и лишнего внимания почти нет. Это не против кого-то: это про то, чтобы отдыхать спокойно и чувствовать себя в безопасности.</p>
+        <div class="calm"><span>Приходим и уходим компанией</span><span>Присматриваем друг за другом</span><span>Пишем в чат «я дома»</span></div>
+        <p style="margin-top:22px">Латина для новичков, диско-вечера, караоке и наши тусовки. Партнёр не нужен, опыт тоже.</p>
+        <ul class="dl" id="dl"></ul>
+        <a class="btn light" href="afisha.html#dance">Все вечеринки в афише</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap why">
+    <div>
+      <h2>Для тех, кто только приехал, и для тех, кто здесь давно</h2>
+      <div class="aud">
+        <div><b>Только переехала</b><p>С поддержкой или совсем одна — неважно. Здесь быстро найдётся, с кем пойти в субботу и у кого спросить совета.</p></div>
+        <div><b>Давно в Москве</b><p>Работа, дом, одни и те же места. Хочется новых впечатлений и женского круга, где поддержат и позовут с собой.</p></div>
+      </div>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg><span><b>Встречи придумывают участницы.</b> Каждая может предложить идею и стать хозяйкой встречи.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg><span><b>Студенческие цены.</b> Подписка — 990 ₽ в месяц, разовая встреча — 500 ₽.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg><span><b>Адрес только записавшимся.</b> Он приходит в бот накануне встречи.</span></li>
+      </ul>
+    </div>
+    <div class="wish" role="group" aria-label="Заметка «Хочу в Москве» — отмечай пункты и добавляй свои">
+      <div class="wish-h"><b>Хочу в Москве</b><small>отмечай и дописывай</small></div>
+      <ul id="wishlist">
+        <li><button class="wi" type="button" aria-pressed="true"><i></i><span>Каток в парке</span><em>с Лизой и Аней</em></button></li>
+        <li><button class="wi" type="button" aria-pressed="true"><i></i><span>Танцевать до утра</span><em>с девочками из «Блеска»</em></button></li>
+        <li><button class="wi" type="button" aria-pressed="false"><i></i><span>Заговорить по-французски</span></button></li>
+        <li><button class="wi" type="button" aria-pressed="false"><i></i><span>Крыша с видом на Кремль</span></button></li>
+        <li><button class="wi" type="button" aria-pressed="false"><i></i><span>Третьяковка</span></button></li>
+        <li class="add"><button class="addbtn" type="button" id="addwish">+ новая строка</button><form class="wishform" id="wishform" hidden><input type="text" id="wishin" maxlength="40" placeholder="Например, Большой театр" aria-label="Что хочется сделать в Москве"><button type="submit">Добавить</button></form></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head2"><h2>Чем мы занимаемся</h2><p>Переверни открытку, чтобы увидеть ближайшую встречу.</p></div>
+    <div class="cards mt" id="cards">
+      <article class="pc" data-ty="Знакомства в кафе"><div class="pc-in"><div class="face front"><svg viewBox="0 0 200 120" aria-hidden="true"><rect class="k7" width="200" height="120"/><circle class="k2" cx="160" cy="34" r="24" opacity=".35"/><rect class="k4" y="86" width="200" height="34"/><rect class="k1" y="86" width="200" height="5"/><ellipse class="sh" cx="70" cy="91" rx="34" ry="4"/><ellipse class="k3" cx="70" cy="86" rx="32" ry="6"/><path class="k6" d="M54 83h32l-5-19H59z"/><rect class="k3" x="57" y="72" width="26" height="3"/><circle class="k1" cx="70" cy="60" r="4"/><ellipse class="sh" cx="122" cy="91" rx="20" ry="3"/><ellipse class="k3" cx="122" cy="86" rx="19" ry="5"/><path class="k1" d="M108 60h28v14a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z"/><path class="s1" d="M136 64a7 7 0 0 1 0 14"/><path class="s5" d="M116 52c-3-4 3-6 0-10M126 52c-3-4 3-6 0-10" opacity=".45"/><rect class="k3" x="156" y="46" width="9" height="40" rx="2"/><path class="k2" d="M160.5 28c5 6 5 11 0 14-5-3-5-8 0-14z"/></svg><div><h3>Знакомства в кафе</h3><p>Кофе, разговоры и обмен опытом: где жить, работать и что посмотреть в Москве.</p></div></div></div></article>
+      <article class="pc hot" data-ty="Танцы и вечеринки"><div class="pc-in"><div class="face front"><svg viewBox="0 0 200 120" aria-hidden="true"><defs><pattern id="pcf" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#ffc2d6"/></pattern><radialGradient id="pcs" cx="38%" cy="32%" r="75%"><stop offset=".55" stop-color="#5a0f2c" stop-opacity="0"/><stop offset="1" stop-color="#3a0a1d" stop-opacity=".75"/></radialGradient></defs><rect class="k6" width="200" height="120"/><path fill="#fff" opacity=".08" d="M100 48 8 120h44zM100 48l48 72h44zM100 48 0 70v26zM100 48l100 22v26z"/><rect class="k3" x="99" y="0" width="2" height="20" opacity=".8"/><circle class="k1" cx="100" cy="48" r="28"/><circle fill="url(#pcf)" cx="100" cy="48" r="28"/><circle fill="url(#pcs)" cx="100" cy="48" r="28"/><ellipse class="k3" cx="90" cy="38" rx="7" ry="4" opacity=".7" transform="rotate(-30 90 38)"/><path class="k3" d="M40 30l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path class="k2" d="M160 22l1.6 4.4L166 28l-4.4 1.6L160 34l-1.6-4.4L154 28l4.4-1.6z"/><path class="k2" d="M150 86l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path class="k3" d="M54 90l1.4 3.6L59 95l-3.6 1.4L54 100l-1.4-3.6L49 95l3.6-1.4z"/><rect class="k1" y="104" width="200" height="16" opacity=".6"/></svg><div><h3>Танцы и тусовки</h3><p>Латина для новичков, диско-вечера, караоке и вечеринки клуба.</p></div></div></div></article>
+      <article class="pc" data-ty="Книжный и speaking"><div class="pc-in"><div class="face front"><svg viewBox="0 0 200 120" aria-hidden="true"><rect class="k7" width="200" height="120"/><rect class="k4" y="96" width="200" height="24"/><ellipse class="sh" cx="70" cy="97" rx="42" ry="4"/><rect class="k6" x="34" y="84" width="76" height="12" rx="2"/><rect class="k1" x="40" y="72" width="70" height="12" rx="2"/><rect class="k2" x="30" y="60" width="74" height="12" rx="2"/><rect class="k3" x="38" y="65" width="44" height="2" opacity=".7"/><rect class="k3" x="48" y="77" width="40" height="2" opacity=".6"/><rect class="k3" x="42" y="89" width="50" height="2" opacity=".5"/><ellipse class="sh" cx="128" cy="97" rx="14" ry="3"/><path class="k3" d="M118 74h20v15a7 7 0 0 1-7 7h-6a7 7 0 0 1-7-7z"/><path class="s1" d="M138 78a5 5 0 0 1 0 10"/><rect class="k3" x="18" y="12" width="70" height="28" rx="13"/><path class="k3" d="M38 38l-5 11 14-9z"/><text x="53" y="31" text-anchor="middle" class="k6" style="font:700 13px Manrope,sans-serif">Hello!</text><rect class="k1" x="112" y="24" width="70" height="28" rx="13"/><path class="k1" d="M160 50l7 11-15-8z"/><text x="147" y="43" text-anchor="middle" class="k3" style="font:700 13px Manrope,sans-serif">Salut!</text><path class="k2" d="M172 82l1.6 4.4L178 88l-4.4 1.6L172 94l-1.6-4.4L166 88l4.4-1.6z"/></svg><div><h3>Книжный и speaking club</h3><p>Книга месяца и разговорные вечера на английском, французском и турецком.</p></div></div></div></article>
+      <article class="pc" data-ty="Музеи и выходы"><div class="pc-in"><div class="face front"><svg viewBox="0 0 200 120" aria-hidden="true"><rect class="k7" width="200" height="120"/><circle class="k2" cx="168" cy="26" r="12"/><rect class="k4" y="98" width="200" height="22"/><path class="k3" d="M46 42 100 16l54 26z"/><circle class="k1" cx="100" cy="32" r="4"/><rect class="k1" x="46" y="42" width="108" height="8"/><rect class="k6" x="52" y="50" width="96" height="40" opacity=".3"/><g class="k3"><rect x="56" y="50" width="9" height="40"/><rect x="77" y="50" width="9" height="40"/><rect x="114" y="50" width="9" height="40"/><rect x="135" y="50" width="9" height="40"/></g><rect class="k6" x="93" y="62" width="14" height="28" rx="7"/><rect class="k1" x="42" y="90" width="116" height="8"/><rect class="k6" x="36" y="97" width="128" height="5"/></svg><div><h3>Музеи и выходы</h3><p>Выставки, прогулки, каток — культурная Москва вместе.</p></div></div></div></article>
+      <article class="pc" data-ty="Кино"><div class="pc-in"><div class="face front"><svg viewBox="0 0 200 120" aria-hidden="true"><rect class="k5" width="200" height="120"/><rect class="k2" x="46" y="24" width="108" height="56" rx="3" opacity=".85"/><path class="k1" d="M0 0h64c-10 30-6 70 6 120H0z"/><path class="k1" d="M200 0h-64c10 30 6 70-6 120h70z"/><path class="k6" opacity=".45" d="M20 0c-4 40-2 80 6 120h8c-8-40-10-80-6-120zM180 0c4 40 2 80-6 120h-8c8-40 10-80 6-120z"/><rect class="k6" width="200" height="12"/><g class="k6"><circle cx="10" cy="12" r="7"/><circle cx="30" cy="12" r="7"/><circle cx="50" cy="12" r="7"/><circle cx="70" cy="12" r="7"/><circle cx="90" cy="12" r="7"/><circle cx="110" cy="12" r="7"/><circle cx="130" cy="12" r="7"/><circle cx="150" cy="12" r="7"/><circle cx="170" cy="12" r="7"/><circle cx="190" cy="12" r="7"/></g><g class="k6"><rect x="44" y="94" width="22" height="30" rx="9"/><rect x="72" y="92" width="22" height="30" rx="9"/><rect x="106" y="92" width="22" height="30" rx="9"/><rect x="134" y="94" width="22" height="30" rx="9"/></g></svg><div><h3>Вечер кино</h3><p>Пледы, какао и фильм, за который проголосовал чат.</p></div></div></div></article>
+      <article class="pc" data-ty="Мастер-классы"><div class="pc-in"><div class="face front"><svg viewBox="0 0 200 120" aria-hidden="true"><rect class="k7" width="200" height="120"/><rect class="k4" y="94" width="200" height="26"/><ellipse class="k6" cx="82" cy="97" rx="44" ry="9"/><ellipse class="k3" cx="82" cy="92" rx="44" ry="9"/><path class="k1" d="M66 90c-7-16-4-28 6-36v-8h20v8c10 8 13 20 6 36z"/><rect class="k2" x="63" y="70" width="38" height="5"/><path class="k3" opacity=".35" d="M76 56c-7 8-9 18-5 31h4c-3-12-1-22 5-29z"/><ellipse class="sh" cx="154" cy="95" rx="16" ry="3"/><rect class="k3" x="142" y="66" width="24" height="28" rx="4"/><path class="s5" d="M148 66l-6-24M154 66V36M160 66l7-22"/><circle class="k1" cx="142" cy="41" r="3.5"/><circle class="k2" cx="154" cy="35" r="3.5"/><circle class="k6" cx="167" cy="43" r="3.5"/></svg><div><h3>Мастер-классы</h3><p>Свечи, коллажи, шопперы. Учим друг друга, платим только за материалы.</p></div></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band white" id="together">
+  <div class="wrap">
+    <div class="head2"><h2>Клуб, который мы делаем сами</h2><p>Здесь нет организатора, который всё придумывает за всех. Мы знакомимся, рассказываем, кто что умеет, и сами предлагаем встречи: кто-то учит бачате, кто-то ведёт speaking club, кто-то знает лучший каток в городе.</p></div>
+    <div class="together">
+      <div class="board" id="board" role="group" aria-label="Доска идей участниц">
+        <div class="idea" style="background:#ffe1ea;--rot:-1.5deg"><p>Давайте speaking club на французском?</p><div class="by"><span>Полина</span><button class="plus" type="button" aria-pressed="false" data-n="9"></button></div></div>
+        <div class="idea" style="background:#fff1c9;--rot:1.2deg"><p>Научу бачате — пять лет танцую!</p><div class="by"><span>Даша</span><button class="plus" type="button" aria-pressed="false" data-n="14"></button></div></div>
+        <div class="idea" style="background:#ffe6d8;--rot:-.8deg"><p>Кино-вечер с пледами раз в месяц</p><div class="by"><span>Вика</span><button class="plus" type="button" aria-pressed="false" data-n="11"></button></div></div>
+        <div class="idea" style="background:#efe4fb;--rot:1.6deg"><p>Мастер-класс по свечам, всё нужное у меня есть</p><div class="by"><span>Катя</span><button class="plus" type="button" aria-pressed="false" data-n="8"></button></div></div>
+      </div>
+      <div class="poll" id="poll">
+        <div class="poll-h"><small style="font-weight:700;color:var(--mute)">Голосование в чате</small><span>до пятницы</span></div>
+        <h3>Куда идём в последнюю субботу января?</h3>
+        <div class="opts" id="opts" role="group" aria-label="Варианты"></div>
+        <p class="poll-f" id="pollf"></p>
+      </div>
+    </div>
+    <div class="flow">
+      <div><small>в чате</small><b>Предлагаешь идею</b><p>Место, хобби, язык, любимый фильм — всё, чем хочется поделиться.</p></div>
+      <div><small>2–3 дня</small><b>Голосуем</b><p>Выбираем дату и тему вместе.</p></div>
+      <div><small>за неделю</small><b>Хозяйка готовит встречу</b><p>Та, кто предложила, договаривается о месте, а чат помогает.</p></div>
+      <div><small>в день встречи</small><b>Записываемся и идём</b><p>С подпиской — просто записаться, гостьям — взнос 500 ₽.</p></div>
+    </div>
+    <p class="note">Идеи, имена и голоса — пример для макета.</p>
+  </div>
+</section>
+
+
+
+<section class="band white" id="pick">
+  <div class="wrap pick">
+    <div>
+      <h2>Подбери свою первую встречу</h2>
+      <p class="lead">Два вопроса — и мы подскажем, с чего начать.</p>
+      <fieldset><legend>Какое настроение?</legend><div class="chips" id="q1" role="group" aria-label="Настроение"></div></fieldset>
+      <fieldset><legend>Когда удобнее?</legend><div class="chips" id="q2" role="group" aria-label="Время"></div></fieldset>
+    </div>
+    <div class="pick-res"><div id="pickres" aria-live="polite"></div><p class="pick-more" id="pickmore"></p></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head2"><h2>Ближайшие встречи</h2><a class="more" href="afisha.html">Вся афиша →</a></div>
+    <div class="mt" id="next"></div>
+    <p class="note">Даты, места, имена и цены — пример для макета.</p>
+  </div>
+</section>
+
+<section class="band white" id="partners">
+  <div class="wrap">
+    <div class="head2"><h2>Партнёры клуба</h2><p>Скидки для участниц у тех, кого мы любим сами. Список только начинается.</p></div>
+    <div class="partners mt">
+      <article class="pt-main">
+        <div>
+          <span class="pt-badge">Партнёр клуба</span>
+          <div class="pt-name">Bridge to the World</div>
+          <p class="pt-kind">Языковая школа · курсы для участниц «Блеска»</p>
+          <div class="langs"><span>французский</span><span>английский</span><span>турецкий</span></div>
+        </div>
+        <div class="pt-deal"><small>до</small>−30%<small>на курсы языков</small></div>
+      </article>
+      <div class="soon">
+        <div><div><b>Студия танцев</b><small>занятия для участниц</small></div><span>скоро</span></div>
+        <div><div><b>Кофейня для встреч</b><small>скидка для клуба</small></div><span>скоро</span></div>
+        <div><div><b>Красота и уход</b><small>маникюр, брови, спа</small></div><span>скоро</span></div>
+      </div>
+    </div>
+    <p class="note">Хотите стать партнёром клуба? <a href="venues.html">Напишите нам</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="plans">
+  <div class="wrap">
+    <div class="head2"><h2>Всего два варианта</h2><a class="more" href="join.html">Подробнее об участии →</a></div>
+    <div class="tiers two mt">
+      <div class="t"><h3>Гостья</h3><div class="pr">500 ₽ <small>/ встреча</small></div><p class="sub">Разово, без обязательств</p><ul><li>Любая встреча из афиши</li><li>Можно сначала посмотреть на клуб</li><li>Материалы мастер-классов — отдельно</li></ul><a class="btn line" href="afisha.html">Выбрать встречу</a></div>
+      <div class="t hot"><h3>Подписка на клуб</h3><div class="pr">990 ₽ <small>/ месяц</small></div><p class="sub">Окупается уже со второй встречи</p><ul><li>Закрытый чат клуба</li><li>Выбираем и придумываем встречи вместе, голосуем за темы</li><li>Все встречи из афиши — просто записываешься</li><li>Доплата только за материалы на мастер-классах</li><li>Скидки у партнёров клуба</li></ul><a class="btn" href="join.html#apply">Оформить подписку</a></div>
+    </div>
+    <p class="note">Свой кофе в кафе и билеты в музей каждая оплачивает сама, как обычно. Цены — пример для макета.</p>
+  </div>
+</section>
+
+<section class="band dark" id="rules">
+  <div class="wrap rules">
+    <div><h2>Атмосфера клуба</h2><p class="lead">Правил немного, и они одинаковые для всех.</p></div>
+    <ol>
+      <li><b>Клуб делаем вместе</b>Каждая может предложить встречу и стать её хозяйкой. Никто не обязан — но каждой рады.</li>
+      <li><b>Доброжелательность</b>Новенькую всегда зовём за стол. Здесь не соревнуются и не оценивают.</li>
+      <li><b>Без продаж и рекламы</b>Никаких «сетевых» предложений, курсов и марафонов внутри клуба.</li>
+      <li><b>Что сказано в клубе, остаётся в клубе</b>Не пересказываем чужие истории и не выкладываем фото без согласия.</li>
+      <li><b>Отдыхаем спокойно</b>На вечеринки приходим и уходим компанией, присматриваем друг за другом и пишем в чат «я дома».</li>
+      <li><b>Безопасность</b>Адрес встречи получают только записавшиеся. Нарушила правила — предупреждение, повторно — выход из клуба.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band white faq" id="faq">
+  <div class="wrap">
+    <h2>Вопросы</h2>
+    <div class="mt">
+      <details open><summary>Сколько лет участницам?</summary><p>Клуб для девушек от 18 до 26 лет. Возраст проверяем один раз, по документу на первой встрече.</p></details>
+      <details><summary>Это клуб против мужчин?</summary><p>Нет. Мы просто хотим танцевать и отдыхать спокойно, своей компанией. Когда нас много, никто не мешает, и можно ни о чём не думать, кроме музыки.</p></details>
+      <details><summary>Я только переехала и никого не знаю</summary><p>Именно для этого клуб и создан. Большинство приходит одна, а на встречах «Новенькие» все такие же новенькие, как ты.</p></details>
+      <details><summary>Кто организует встречи?</summary><p>Сами участницы. Предлагаешь идею в чате, мы голосуем, и та, кто предложила, становится хозяйкой встречи. Остальные помогают: кто-то ищет место, кто-то делает афишу.</p></details>
+      <details><summary>Что входит в подписку?</summary><p>Закрытый чат, голосования и все встречи из афиши — просто записываешься. Доплата только за материалы на мастер-классах. Свой кофе в кафе и билеты в музей каждая берёт себе сама.</p></details>
+      <details><summary>Можно прийти без подписки?</summary><p>Да, гостьей: любая встреча стоит 500 ₽. Если захочется ходить чаще, подписка выйдет выгоднее уже со второй встречи в месяц.</p></details>
+      <details><summary>Я давно живу в Москве. Мне подойдёт?</summary><p>Конечно. Если хочется выбраться из привычного круга, попробовать новое и найти подруг, с которыми легко, — тебе к нам.</p></details>
+      <details><summary>Я не умею танцевать</summary><p>И не нужно. На латине первый час — урок для новичков, а на диско-вечерах все танцуют как хотят.</p></details>
+      <details><summary>Где проходят встречи?</summary><p>В кафе, студиях, музеях и парках у удобных станций метро. Точный адрес приходит в бот накануне — только тем, кто записался.</p></details>
+      <details><summary>Как платить?</summary><p>По СБП или картой российского банка. Без автосписаний: подписку продлеваешь сама, когда захочешь.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap cta">
+    <span class="tw" style="--x:88%;--y:18%;--s:18px;--c:#ff9fbf" aria-hidden="true"></span>
+    <span class="tw" style="--x:70%;--y:74%;--s:11px;--d:1.3s" aria-hidden="true"></span>
+    <div><h2>Начни с одной встречи</h2><p>Приходи гостьей за 500 ₽ или сразу оформи подписку и голосуй за следующие встречи.</p></div>
+    <div class="btns"><a class="btn light" href="join.html#apply">Присоединиться</a><a class="btn line" href="afisha.html">Афиша</a></div>
+  </div>
+</section>
+
+<footer class="site-foot"><div class="bigmark" aria-hidden="true">Блеск<svg viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg></div><div class="cols">
+  <div><a class="logo" href="index.html"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>Блеск</a><p>Клуб для девушек в Москве: встречи, танцы, книги, кино и новые подруги.</p></div>
+  <nav aria-label="Клуб"><b>Клуб</b><a href="afisha.html">Афиша</a><a href="join.html">Участие</a><a href="index.html#faq">Вопросы</a></nav>
+  <nav aria-label="Сотрудничество"><b>Сотрудничество</b><a href="index.html#partners">Партнёры клуба</a><a href="venues.html">Для кафе, студий и школ</a><a href="privacy.html">Обработка персональных данных</a></nav>
+  <nav aria-label="Связь"><b>Связь</b><span>Телеграм-бот клуба</span><span>Канал в Телеграме</span><span>ВКонтакте</span></nav>
+</div><div class="legal"><span>© 2026 Блеск · Москва</span><span>Только для совершеннолетних, 18+</span></div></footer>
+
+<script src="site.js"></script>
+<script src="data.js"></script>
+<script>
+{
+const U=window.SPLU,D=window.SPL||{events:[],dance:'',guest:500},E=D.events;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const short=U.short;
+const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>';
+const HEART='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 10.5S1 7.6 1 4.4A2.4 2.4 0 0 1 6 3a2.4 2.4 0 0 1 5 1.4C11 7.6 6 10.5 6 10.5z"/></svg>';
+const COLORS=['#ffffff','#ff9fbf','#ffd8c6','#ffc2d6'];
+const spark=(x,y,dx,dy,z,t)=>{const s=document.createElement('i');s.className='spk';s.style.cssText=`--x:${x}px;--y:${y}px;--dx:${dx}px;--dy:${dy}px;--z:${z}px;--t:${t}s;--c:${COLORS[Math.floor(Math.random()*COLORS.length)]}`;document.body.appendChild(s);setTimeout(()=>s.remove(),t*1000+60)};
+const burst=(x,y,n=14,spread=90)=>{if(RM)return;for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,d=spread*(.4+Math.random()*.6);spark(x,y,Math.cos(a)*d,Math.sin(a)*d,8+Math.random()*10,.7+Math.random()*.5)}};
+const burstAt=el=>{const r=el.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,10,50)};
+
+// hero
+document.getElementById('tixplace').insertAdjacentHTML('afterbegin',U.pin);
+const chat=document.getElementById('chat');
+if(document.visibilityState==='visible'&&!RM){chat.classList.add('play');setTimeout(()=>chat.classList.remove('play'),3600)}
+const f=E[0];
+if(f)document.getElementById('nextline').innerHTML=`<span>Ближайшая встреча — <b>${f.wd}, ${f.d} ${U.gen[f.mo]||f.mo}</b> · ${f.t} · ${U.metro(f.m)}</span>`;
+let last=0;
+document.getElementById('hero').addEventListener('pointermove',ev=>{if(RM||ev.pointerType!=='mouse')return;const now=performance.now();if(now-last<45)return;last=now;spark(ev.clientX,ev.clientY,(Math.random()-.5)*50,20+Math.random()*40,6+Math.random()*8,.8)});
+
+// chat quick replies
+const feed=document.getElementById('feed'),typing=document.getElementById('typing'),who=document.getElementById('who');
+const R={'Я с вами!':['Лиза','#ffe0cc','Ура! Ждём у выхода из метро в 10:20'],'А можно с подругой?':['Мадина','#f8dea6','Конечно! Пусть придёт гостьей, места ещё есть'],'Что надеть?':['Аня','#ffc9d9','Что-нибудь удобное. И шарф: в музеях бывает прохладно']};
+let minute=6;
+const bubble=(text,me,name,color)=>{const m=document.createElement('div');m.className='msg new'+(me?' me':'');if(!me){const a=document.createElement('span');a.className='av';a.style.background=color;a.textContent=name[0];m.appendChild(a)}const p=document.createElement('p');if(!me){const s=document.createElement('small');s.textContent=name;p.appendChild(s)}p.append(text);const t=document.createElement('time');t.textContent='10:'+String(minute++).padStart(2,'0');if(me)t.insertAdjacentHTML('beforeend','<svg viewBox="0 0 15 10" aria-hidden="true"><path d="M1 5.5l3 3L10 1.5M6.5 8.5l1 .5L14 1.5"/></svg>');p.appendChild(t);m.appendChild(p);feed.insertBefore(m,typing);feed.scrollTop=feed.scrollHeight};
+document.getElementById('qr').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;b.disabled=true;const [name,color,reply]=R[b.textContent];bubble(b.textContent,true);who.textContent=`${name} печатает`;typing.hidden=false;feed.scrollTop=feed.scrollHeight;setTimeout(()=>{bubble(reply,false,name,color);typing.hidden=true},1300)});
+
+// ribbon
+const words=['Танцуем спокойно','Знакомства','Speaking club','Книжный клуб','Музеи','Кино','Мастер-классы','Тусовки','Новые подруги'];
+const one=words.map(w=>`<span>${w}</span>${STAR}`).join('');
+document.getElementById('track').innerHTML=one+one;
+
+// wishlist
+const wl=document.getElementById('wishlist'),addb=document.getElementById('addwish'),wf=document.getElementById('wishform'),wi=document.getElementById('wishin');
+wl.addEventListener('click',ev=>{const b=ev.target.closest('.wi');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));if(on)burstAt(b.querySelector('i'))});
+addb.addEventListener('click',()=>{addb.hidden=true;wf.hidden=false;wi.focus()});
+wf.addEventListener('submit',ev=>{ev.preventDefault();const v=wi.value.trim();if(v){const li=document.createElement('li');const b=document.createElement('button');b.className='wi';b.type='button';b.setAttribute('aria-pressed','false');b.innerHTML='<i></i>';const s=document.createElement('span');s.textContent=v;b.appendChild(s);li.appendChild(b);wl.insertBefore(li,wl.querySelector('.add'))}wi.value='';wf.hidden=true;addb.hidden=false;addb.focus()});
+
+// postcards flip to the next date of that format
+const FLIP='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8a6 6 0 0 1 10.5-4M14 8a6 6 0 0 1-10.5 4M12.5 1v3h-3M3.5 15v-3h3"/></svg>';
+document.querySelectorAll('.pc').forEach(pc=>{
+  const list=E.filter(e=>e.ty===pc.dataset.ty),e=list[0];
+  pc.querySelector('.front>div').insertAdjacentHTML('beforeend',`<button class="flipbtn" type="button" aria-expanded="false">${FLIP}Ближайшая встреча</button>`);
+  const back=document.createElement('div');back.className='face back';back.setAttribute('inert','');
+  back.innerHTML=e?`<small>Ближайшая встреча</small><div class="bd">${e.d}<span>${U.gen[e.mo]||e.mo}, ${e.wd}</span></div><b>${e.t}</b><p>${e.time} · ${U.metro(e.m)} · в подписке или ${U.rub(D.guest+(e.mat||0))}</p><p>${list.length>1?`и ещё ${list.length-1} в афише`:''}</p><div class="row"><a class="btn light sm" href="afisha.html">В афишу</a><button class="flipbtn" type="button">${FLIP}Назад</button></div>`:`<small>Скоро в афише</small><b>Предложи такую встречу в чате</b><div class="row"><button class="flipbtn" type="button">${FLIP}Назад</button></div>`;
+  pc.querySelector('.pc-in').appendChild(back);
+  const fr=pc.querySelector('.front');
+  pc.addEventListener('click',ev=>{if(!ev.target.closest('.flipbtn'))return;const on=!pc.classList.contains('flip');pc.classList.toggle('flip',on);if(on){fr.setAttribute('inert','');back.removeAttribute('inert');back.querySelector('.flipbtn').focus({preventScroll:true})}else{back.setAttribute('inert','');fr.removeAttribute('inert');fr.querySelector('.flipbtn').focus({preventScroll:true})}fr.querySelector('.flipbtn').setAttribute('aria-expanded',String(on))});
+});
+
+// idea board: +1
+document.querySelectorAll('.plus').forEach(b=>{const draw=()=>{b.innerHTML=`${HEART}${b.dataset.n}`;b.setAttribute('aria-label',`Поддержать идею, сейчас ${b.dataset.n}`)};draw();b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));b.dataset.n=+b.dataset.n+(on?1:-1);draw();if(on)burstAt(b)})});
+
+// poll
+const OPTS=[['Каток в парке',12],['Пижамная вечеринка',17],['Ночь в музее',9],['Караоке',14]];
+let mine=-1;
+const optsEl=document.getElementById('opts'),pollf=document.getElementById('pollf');
+const drawPoll=()=>{const votes=OPTS.map((o,i)=>o[1]+(i===mine?1:0)),tot=votes.reduce((a,b)=>a+b,0);optsEl.innerHTML=OPTS.map((o,i)=>{const p=Math.round(votes[i]/tot*100);return `<button class="opt" type="button" data-i="${i}" aria-pressed="${i===mine}" style="--p:${p}%"><span>${o[0]}</span><b>${p}%</b></button>`}).join('');pollf.textContent=mine<0?`${tot} голосов. Нажми на вариант, чтобы проголосовать.`:`${tot} голосов. Твой голос учтён — можно передумать до пятницы.`};
+optsEl.addEventListener('click',ev=>{const b=ev.target.closest('.opt');if(!b)return;mine=+b.dataset.i===mine?-1:+b.dataset.i;drawPoll();const nb=optsEl.querySelector(`[data-i="${b.dataset.i}"]`);if(mine>=0){burstAt(nb.querySelector('b'))}nb.focus({preventScroll:true})});
+drawPoll();
+
+// dance band
+const dances=E.filter(e=>e.ty===D.dance).slice(0,3);
+document.getElementById('dl').innerHTML=dances.map(e=>`<li><span class="d">${e.d}<small>${short(e)}, ${e.wd}</small></span><b>${e.t}</b><span>${e.time} · ${U.metro(e.m)} · в подписке</span></li>`).join('');
+if(dances[0]){const d=dances[0];document.getElementById('ftix').innerHTML=`<span class="d">${d.d}<small>${short(d)}</small></span><b>${d.t}</b><span>${d.wd}, ${d.time} · м. ${d.m}</span>`}
+let sd=11;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
+const cx=200,cy=200,r=118,st=14,pal=['#ffffff','#ffe3ee','#ffc8db','#ff9fbf','#e46a96','#b8285a','#8a1a44'];
+let cells='';
+for(let y=cy-r;y<cy+r;y+=st){const dy=y+st/2-cy,w=Math.sqrt(Math.max(0,r*r-dy*dy));for(let x=cx-w-st;x<cx+w;x+=st){const dist=Math.hypot(x+st/2-150,y+st/2-145)/r;let k=Math.round(dist*3.2+rnd()*2.4-1.2);k=Math.max(0,Math.min(pal.length-1,k));cells+=`<rect x="${x.toFixed(1)}" y="${y}" width="${st-1.6}" height="${st-1.6}" fill="${pal[k]}"/>`}}
+const sp=(x,y,z)=>`M${x} ${y-z}L${x+z*.22} ${y-z*.22}L${x+z} ${y}L${x+z*.22} ${y+z*.22}L${x} ${y+z}L${x-z*.22} ${y+z*.22}L${x-z} ${y}L${x-z*.22} ${y-z*.22}Z`;
+const rays=[0,45,90,135,180,225,270,315].map(a=>`<path d="M200 200 L${200+260*Math.cos((a-5)*Math.PI/180)} ${200+260*Math.sin((a-5)*Math.PI/180)} L${200+260*Math.cos((a+5)*Math.PI/180)} ${200+260*Math.sin((a+5)*Math.PI/180)}Z" fill="#fff" opacity=".06"/>`).join('');
+const glints=[[118,120,18,0],[276,150,14,.8],[236,282,16,1.6],[150,262,11,2.2],[300,236,10,1.1]].map(([x,y,z,d])=>`<path class="glint" style="animation-delay:${d}s" d="${sp(x,y,z)}" fill="#fff"/>`).join('');
+const ball=document.getElementById('ball');
+ball.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 400 400" aria-hidden="true"><defs><clipPath id="bc"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath><radialGradient id="bs" cx="36%" cy="32%" r="78%"><stop offset=".45" stop-color="#5a0f2c" stop-opacity="0"/><stop offset="1" stop-color="#2e0616" stop-opacity=".8"/></radialGradient></defs><g class="rays">${rays}</g><rect x="198" y="0" width="4" height="${cy-r+6}" fill="#f6cfdd"/><rect x="186" y="${cy-r-8}" width="28" height="16" rx="4" fill="#f6cfdd"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#6b1333"/><g clip-path="url(#bc)">${cells}</g><circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#bs)"/><ellipse cx="160" cy="150" rx="30" ry="16" fill="#fff" opacity=".45" transform="rotate(-35 160 150)"/>${glints}</svg>`);
+const band=document.getElementById('danceband');
+band.addEventListener('pointermove',ev=>{if(RM||ev.pointerType!=='mouse')return;const b=band.getBoundingClientRect();ball.style.transform=`rotate(${((ev.clientX-b.left)/b.width-.5)*-10}deg)`});
+band.addEventListener('pointerleave',()=>{ball.style.transform=''});
+ball.addEventListener('click',()=>{const b=ball.getBoundingClientRect();burst(b.left+b.width/2,b.top+b.height/2,26,b.width*.75);ball.classList.add('party');ball.querySelector('.ball-hint').textContent='вечеринка начинается!';setTimeout(()=>ball.classList.remove('party'),3000)});
+
+// first meetup picker
+const MOODS=[['Потанцевать',['Танцы и вечеринки']],['Поговорить и познакомиться',['Знакомства в кафе','Книжный и speaking']],['Сделать что-то руками',['Мастер-классы']],['Культура и кино',['Музеи и выходы','Кино']]];
+const WHEN=[['Выходные',['сб','вс']],['Будни вечером',['пн','вт','ср','чт','пт']],['Неважно',null]];
+let mood=0,when=0;
+const q1=document.getElementById('q1'),q2=document.getElementById('q2');
+const pick=()=>{
+  q1.innerHTML=MOODS.map((m,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===mood}">${m[0]}</button>`).join('');
+  q2.innerHTML=WHEN.map((w,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===when}">${w[0]}</button>`).join('');
+  const tys=MOODS[mood][1],days=WHEN[when][1];
+  let res=E.filter(e=>tys.includes(e.ty)&&(!days||days.includes(e.wd)));
+  let note='';
+  if(!res.length){res=E.filter(e=>tys.includes(e.ty));note='В это время таких встреч пока нет — вот ближайшая в другой день. '}
+  document.getElementById('pickres').innerHTML=res[0]?U.ticket(res[0],{solid:true,label:'Записаться'}):'';
+  document.getElementById('pickmore').textContent=note+(res.length>1?`Ещё ${res.length-1} похожих встреч в афише.`:'');
+};
+q1.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;mood=+b.dataset.i;pick()});
+q2.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;when=+b.dataset.i;pick()});
+pick();
+
+document.getElementById('next').innerHTML=E.slice(0,4).map(e=>U.ticket(e)).join('');
+}
+</script>
+</body>
+</html>

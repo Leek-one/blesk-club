@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Для заведений — Блеск</title>
+<meta name="claude:search" content="Страница клуба «Блеск» для кафе, студий, музеев и мастерских Москвы: провести у себя встречу небольшой компании девушек или дать участницам скидку. Форматы сотрудничества, как это работает, вопросы и форма заявки.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.papply{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px);align-items:start}
+@media(max-width:900px){.papply{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="site-head"><nav class="nav" aria-label="Основное меню">
+  <a class="logo" href="index.html"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>Блеск</a>
+  <div class="links"><a href="afisha.html">Афиша</a><a href="join.html">Участие</a><a href="index.html#faq">Вопросы</a></div>
+  <a class="btn sm" href="#papply">Предложить место</a>
+</nav></header>
+
+<section class="phero">
+  <div class="wrap">
+    <div><h1>Для кафе, студий и школ</h1><p class="lead">Мы собираем небольшие компании девушек, которые хотят открывать Москву: и тех, кто недавно переехал, и тех, кто живёт здесь давно. Ищем места, которые рады новым гостям.</p></div>
+    <div class="figs"><div><b>6–15 гостий</b>на одной встрече</div><div><b>0 ₽</b>плата клубу за участие</div></div>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap">
+    <h2>Как можно сотрудничать</h2>
+    <div class="fmt mt">
+      <div class="f"><h3>Встреча у вас</h3><p>Ужин, мастер-класс, экскурсия или занятие для компании из 6–15 девушек. Бронируем за две недели и вносим предоплату.</p></div>
+      <div class="f"><h3>Скидка для участниц</h3><p>На ваших условиях: например, только по будням или в дневные часы, когда у вас тихо.</p></div>
+      <div class="f"><h3>Подарок для клуба</h3><p>Сертификат или пробное занятие на большой встрече — с рассказом о вас всем участницам.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Как это работает</h2>
+    <div class="flow">
+      <div><small>15 минут</small><b>Созвон</b><p>Обсуждаем формат, даты и условия. Решаете вы.</p></div>
+      <div><small>за 2 недели</small><b>Бронь и предоплата</b><p>Подтверждаем количество гостий и вносим предоплату.</p></div>
+      <div><small>в день встречи</small><b>Хозяйка встречи на месте</b><p>Хозяйка встречи из клуба встречает девушек и ведёт программу.</p></div>
+      <div><small>после</small><b>Рассказ о вас</b><p>Фото и пост о встрече в канале клуба, если вы не против.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="papply">
+  <div class="wrap papply">
+    <div><h2>Предложить место</h2><p class="lead">Ответим в течение двух рабочих дней и предложим время для созвона.</p></div>
+    <form class="card" id="pform" novalidate>
+      <div class="f2">
+        <label class="fl" for="pn">Название<input type="text" id="pn" placeholder="Кофейня «…»"></label>
+        <label class="fl" for="pc">Тип места<select id="pc"><option>Кафе или ресторан</option><option>Студия</option><option>Музей или галерея</option><option>Мастерская</option><option>Другое</option></select></label>
+      </div>
+      <div class="f2">
+        <label class="fl" for="pm">Метро<input type="text" id="pm" placeholder="Бауманская"></label>
+        <label class="fl" for="pt">Контакт для связи<input type="text" id="pt" placeholder="@telegram или телефон"></label>
+      </div>
+      <label class="fl" for="po">Что хотели бы предложить<textarea id="po" placeholder="Мастер-класс по керамике для 10 человек в субботу днём"></textarea></label>
+      <label class="consent" for="pcons"><input type="checkbox" id="pcons"><span>Согласие на обработку персональных данных по <a href="privacy.html">политике клуба</a></span></label>
+      <button class="btn" type="submit">Отправить</button>
+      <p class="ok" id="pok" hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="band white faq">
+  <div class="wrap">
+    <h2>Вопросы</h2>
+    <div class="mt">
+      <details open><summary>Сколько это стоит?</summary><p>Ничего. Клуб живёт на подписках и гостевых взносах, с заведений мы денег не берём.</p></details>
+      <details><summary>Кто придёт?</summary><p>Девушки, которые недавно переехали в Москву или живут здесь давно и хотят нового. Приходят компанией вместе с хозяйкой встречи из клуба.</p></details>
+      <details><summary>Можно попробовать один раз?</summary><p>Конечно. Начнём с одной встречи и решим вместе, продолжать ли.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot"><div class="bigmark" aria-hidden="true">Блеск<svg viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg></div><div class="cols">
+  <div><a class="logo" href="index.html"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>Блеск</a><p>Клуб для девушек в Москве: встречи, танцы, книги, кино и новые подруги.</p></div>
+  <nav aria-label="Клуб"><b>Клуб</b><a href="afisha.html">Афиша</a><a href="join.html">Участие</a><a href="index.html#faq">Вопросы</a></nav>
+  <nav aria-label="Сотрудничество"><b>Сотрудничество</b><a href="index.html#partners">Партнёры клуба</a><a href="venues.html">Для кафе, студий и школ</a><a href="privacy.html">Обработка персональных данных</a></nav>
+  <nav aria-label="Связь"><b>Связь</b><span>Телеграм-бот клуба</span><span>Канал в Телеграме</span><span>ВКонтакте</span></nav>
+</div><div class="legal"><span>© 2026 Блеск · Москва</span><span>Только для совершеннолетних, 18+</span></div></footer>
+
+<script src="site.js"></script>
+<script>
+{
+document.getElementById('pform').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=document.getElementById('pn'),ok=document.getElementById('pok');
+  ok.hidden=false;
+  if(!n.value.trim()){n.setAttribute('aria-invalid','true');ok.textContent='Укажите название места.';n.focus();return}
+  if(!document.getElementById('pcons').checked){ok.textContent='Отметьте согласие на обработку данных.';return}
+  n.removeAttribute('aria-invalid');
+  ok.textContent=`Спасибо! Это макет сайта, поэтому заявка «${n.value.trim()}» никуда не отправлена. В рабочей версии мы ответили бы за два рабочих дня.`;
+});
+}
+</script>
+</body>
+</html>

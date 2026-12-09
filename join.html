@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Участие — Блеск</title>
+<meta name="claude:search" content="Участие в клубе «Блеск»: два варианта — гостья (разовая встреча за 500 ₽) или подписка на клуб (990 ₽ в месяц: закрытый чат, голосования и все встречи из афиши, доплата только за материалы мастер-классов). Сравнение, шаги вступления и заявка из трёх шагов, где можно рассказать, что ты можешь привнести в клуб.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.cmp td:not(:first-child),.cmp th:not(:first-child){text-align:center}
+.cmp td:first-child{font-weight:600}
+.cmp .hi{background:var(--soft)}
+.yes{color:var(--pri);font-weight:700}
+.no{color:#d9a8b8}
+.math{margin-top:18px;background:var(--paper);border-radius:18px;padding:16px 20px;box-shadow:var(--sh);display:flex;gap:8px 24px;flex-wrap:wrap;align-items:baseline}
+.math b{font:var(--fdw) 22px var(--fd);color:var(--pri)}
+.apply{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px);align-items:start}
+.steps{display:flex;gap:8px;list-style:none;margin:0 0 6px;padding:0;flex-wrap:wrap}
+.steps li{flex:1 1 0;min-width:6em;border-top:3px solid var(--line);padding-top:8px;font-size:14px;color:var(--mute)}
+.steps li[aria-current=step]{border-color:var(--pri);color:var(--pri);font-weight:700}
+.steps li.done{border-color:var(--acc);color:var(--ink)}
+.step{display:grid;gap:16px}
+.navf{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tierpick{display:grid;gap:10px}
+.tierpick label{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 12px;align-items:center;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;transition:border-color .2s,background .2s}
+.tierpick input{width:20px;height:20px;accent-color:var(--pri)}
+.tierpick label:has(input:checked){border-color:var(--pri);background:var(--soft)}
+.tierpick b{font:var(--fdw) 20px var(--fd)}
+.tierpick span{font-weight:700;white-space:nowrap}
+.tierpick small{grid-column:2/-1;color:var(--mute);font-size:14px}
+.done-box{background:var(--paper);border-radius:var(--r);padding:clamp(22px,3vw,36px);display:grid;gap:14px;box-shadow:var(--sh)}
+.done-box dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px}
+.done-box dt{color:var(--mute)}
+.done-box dd{margin:0}
+.side ul{padding-left:18px;margin:16px 0 0;display:grid;gap:8px}
+@media(max-width:900px){.apply{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.cmp thead{display:none}.cmp tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--line);padding:10px 0}.cmp td{border:0;padding:3px 4px}.cmp td:first-child{grid-column:1/-1;text-align:left;padding-bottom:6px}.cmp td:not(:first-child)::before{content:attr(data-l);display:block;font-size:13px;color:var(--mute);font-weight:400}}
+</style>
+</head>
+<body>
+<header class="site-head"><nav class="nav" aria-label="Основное меню">
+  <a class="logo" href="index.html"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>Блеск</a>
+  <div class="links"><a href="afisha.html">Афиша</a><a href="index.html#together">Как это устроено</a><a href="join.html" aria-current="page">Участие</a><a href="index.html#faq">Вопросы</a></div>
+  <a class="btn sm" href="#apply">Присоединиться</a>
+</nav></header>
+
+<section class="phero">
+  <div class="wrap">
+    <div><h1>Участие в клубе</h1><p class="lead">Всего два варианта: прийти гостьей на одну встречу или оформить подписку и стать частью клуба — придумывать встречи, голосовать и ходить на всё из афиши.</p></div>
+    <div class="figs"><div><b>500 ₽</b>встреча гостьей</div><div><b>990 ₽</b>подписка в месяц</div></div>
+  </div>
+</section>
+
+<section class="band white" style="padding-top:clamp(32px,4vw,56px)">
+  <div class="wrap">
+    <div class="tiers two">
+      <div class="t"><h3>Гостья</h3><div class="pr">500 ₽ <small>/ встреча</small></div><p class="sub">Разово, без обязательств</p><ul><li>Любая встреча из афиши</li><li>Можно сначала посмотреть на клуб</li><li>Материалы мастер-классов — отдельно</li></ul><a class="btn line" href="#apply" data-tier="guest">Выбрать</a></div>
+      <div class="t hot"><h3>Подписка на клуб</h3><div class="pr">990 ₽ <small>/ месяц</small></div><p class="sub">Окупается уже со второй встречи</p><ul><li>Закрытый чат клуба</li><li>Выбираем и придумываем встречи вместе, голосуем за темы</li><li>Все встречи из афиши — просто записываешься</li><li>Доплата только за материалы на мастер-классах</li><li>Скидки у партнёров клуба</li></ul><a class="btn" href="#apply" data-tier="sub">Выбрать</a></div>
+    </div>
+    <div class="math"><span>Две встречи гостьей — <b>1 000 ₽</b></span><span>Подписка на все встречи месяца — <b>990 ₽</b></span></div>
+    <p class="note">Свой кофе в кафе и билеты в музей каждая оплачивает сама, как обычно. Цены — пример для макета.</p>
+  </div>
+</section>
+
+<section class="band" id="compare">
+  <div class="wrap">
+    <h2>Сравнение</h2>
+    <div class="scroll" style="margin-top:24px"><table class="cmp">
+      <thead><tr><th scope="col"></th><th scope="col">Гостья</th><th scope="col" class="hi">Подписка</th></tr></thead>
+      <tbody id="cmp"></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap">
+    <h2>Как присоединиться</h2>
+    <div class="flow">
+      <div><small>2 минуты</small><b>Заявка</b><p>Имя, сколько ты в Москве, что любишь и что хочешь привнести в клуб.</p></div>
+      <div><small>2–3 дня</small><b>Ответ в Телеграме</b><p>Пишем от имени бота клуба и зовём на ближайшую встречу.</p></div>
+      <div><small>ближайшие выходные</small><b>Первая встреча</b><p>Лучше всего «Новенькие» в кафе. Возраст проверяем по документу.</p></div>
+      <div><small>с подпиской</small><b>Чат и голосования</b><p>Предлагаешь идеи, голосуешь и записываешься на всё из афиши.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="apply">
+  <div class="wrap apply">
+    <div class="side">
+      <h2>Заявка</h2>
+      <p class="lead">Ни к чему не обязывает: формат выбираешь и оплачиваешь после ответа.</p>
+      <ul><li>Данные хранятся на серверах в России и не передаются третьим лицам. <a href="privacy.html">Подробнее</a></li><li>Ответ — в Телеграм в течение двух-трёх дней.</li></ul>
+    </div>
+    <div>
+      <form class="card" id="form" novalidate>
+        <ol class="steps" id="steps"><li>О тебе</li><li>Интересы</li><li>Формат</li></ol>
+        <div class="step" data-s="0">
+          <div class="f2">
+            <label class="fl" for="nm">Имя<input type="text" id="nm" autocomplete="given-name" placeholder="Алиса"></label>
+            <label class="fl" for="age">Возраст<select id="age"><option value="">Выбери</option></select></label>
+          </div>
+          <div class="f2">
+            <label class="fl" for="since">Сколько ты в Москве<select id="since"><option>Меньше 3 месяцев</option><option>3–12 месяцев</option><option>1–2 года</option><option>Дольше</option><option>Я из Москвы</option></select></label>
+            <label class="fl" for="metro">Метро или район<input type="text" id="metro" placeholder="Сокол"></label>
+          </div>
+          <label class="fl" for="tg">Ник в Телеграме<input type="text" id="tg" placeholder="@alisa" autocomplete="off"></label>
+        </div>
+        <div class="step" data-s="1" hidden>
+          <fieldset><legend>Что хочется <small style="font-weight:400;color:var(--mute)">— до пяти</small></legend><div class="chips" id="likes"></div></fieldset>
+          <fieldset><legend>Что ты можешь привнести в клуб?</legend><div class="chips" id="give"></div></fieldset>
+          <label class="fl" for="about">Расскажи подробнее <small>необязательно</small><textarea id="about" placeholder="Говорю по-турецки, могу вести speaking club. И знаю лучший каток в городе"></textarea></label>
+        </div>
+        <div class="step" data-s="2" hidden>
+          <fieldset><legend>Как хочешь участвовать</legend><div class="tierpick" id="tierpick"></div></fieldset>
+          <label class="consent" for="c1"><input type="checkbox" id="c1"><span>Согласна на обработку персональных данных в соответствии с <a href="privacy.html">политикой клуба</a></span></label>
+          <label class="consent" for="c2"><input type="checkbox" id="c2"><span>Принимаю <a href="index.html#rules">правила клуба</a></span></label>
+        </div>
+        <p class="err" id="err" role="alert" hidden></p>
+        <div class="navf"><button class="btn line" type="button" id="back" hidden>Назад</button><button class="btn" type="button" id="next">Далее</button><button class="btn" type="submit" id="send" hidden>Отправить заявку</button></div>
+      </form>
+      <div class="done-box" id="done" hidden aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band white faq">
+  <div class="wrap">
+    <h2>Вопросы об участии</h2>
+    <div class="mt">
+      <details open><summary>Сколько лет участницам?</summary><p>Клуб для девушек от 18 до 26 лет.</p></details>
+      <details><summary>Что входит в подписку?</summary><p>Закрытый чат, голосования и все встречи из афиши — просто записываешься. Доплата только за материалы на мастер-классах.</p></details>
+      <details><summary>Обязательно ли проводить встречи самой?</summary><p>Нет. Предлагать идеи и становиться хозяйкой встречи можно, когда захочется. Можно просто приходить и получать удовольствие.</p></details>
+      <details><summary>Как оплатить?</summary><p>По СБП или картой российского банка, по ссылке из бота. Разовую встречу оплачиваешь при записи.</p></details>
+      <details><summary>Есть автосписания?</summary><p>Нет. За несколько дней до конца месяца бот напомнит о продлении — платишь сама, если хочешь остаться.</p></details>
+      <details><summary>Не получается прийти на встречу</summary><p>Отмени запись в боте за 24 часа. Гостевой взнос вернём или перенесём на другую встречу.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="site-foot"><div class="bigmark" aria-hidden="true">Блеск<svg viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg></div><div class="cols">
+  <div><a class="logo" href="index.html"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>Блеск</a><p>Клуб для девушек в Москве: встречи, танцы, книги, кино и новые подруги.</p></div>
+  <nav aria-label="Клуб"><b>Клуб</b><a href="afisha.html">Афиша</a><a href="join.html">Участие</a><a href="index.html#faq">Вопросы</a></nav>
+  <nav aria-label="Сотрудничество"><b>Сотрудничество</b><a href="index.html#partners">Партнёры клуба</a><a href="venues.html">Для кафе, студий и школ</a><a href="privacy.html">Обработка персональных данных</a></nav>
+  <nav aria-label="Связь"><b>Связь</b><span>Телеграм-бот клуба</span><span>Канал в Телеграме</span><span>ВКонтакте</span></nav>
+</div><div class="legal"><span>© 2026 Блеск · Москва</span><span>Только для совершеннолетних, 18+</span></div></footer>
+
+<script src="site.js"></script>
+<script>
+{
+const Y='<span class="yes">да</span>',N='<span class="no">—</span>';
+const H=['Гостья','Подписка'];
+const rows=[
+  ['Цена','500 ₽ за встречу','990 ₽ в месяц'],
+  ['Встречи из афиши','каждая за 500 ₽','все, просто записываешься'],
+  ['Закрытый чат клуба',N,Y],
+  ['Голосования и идеи встреч',N,Y],
+  ['Стать хозяйкой встречи',N,Y],
+  ['Материалы мастер-классов','отдельно','отдельно'],
+  ['Скидки у партнёров клуба',N,'до −30%'],
+  ['Обязательства','никаких','помесячно, без автосписаний']
+];
+document.getElementById('cmp').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map((c,i)=>`<td data-l="${H[i]}"${i===1?' class="hi"':''}>${c}</td>`).join('')}</tr>`).join('');
+
+const age=document.getElementById('age');
+for(let a=18;a<=26;a++){const o=document.createElement('option');o.textContent=a;age.appendChild(o)}
+
+const TIERS=[{id:'guest',n:'Гостья',p:'500 ₽ / встреча',d:'прихожу на отдельные встречи'},{id:'sub',n:'Подписка на клуб',p:'990 ₽ / мес',d:'чат, голосования и все встречи из афиши'}];
+let tier='sub';
+const tp=document.getElementById('tierpick');
+const drawTiers=()=>{tp.innerHTML=TIERS.map(t=>`<label for="t-${t.id}"><input type="radio" name="tier" id="t-${t.id}" value="${t.id}"${t.id===tier?' checked':''}><b>${t.n}</b><span>${t.p}</span><small>${t.d}</small></label>`).join('')};
+drawTiers();
+tp.addEventListener('change',e=>{tier=e.target.value});
+document.querySelectorAll('[data-tier]').forEach(a=>a.addEventListener('click',()=>{tier=a.dataset.tier;drawTiers()}));
+
+const chipSet=(id,items,max)=>{const el=document.getElementById(id);el.innerHTML=items.map(x=>`<button type="button" aria-pressed="false">${x}</button>`).join('');el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')==='true';if(!on&&max&&el.querySelectorAll('[aria-pressed=true]').length>=max)return;b.setAttribute('aria-pressed',String(!on))});return()=>[...el.querySelectorAll('[aria-pressed=true]')].map(b=>b.textContent)};
+const likes=chipSet('likes',['Знакомства в кафе','Танцы','Вечеринки','Книжный клуб','Speaking club','Музеи','Кино','Мастер-классы'],5);
+const give=chipSet('give',['Провести мастер-класс','Вести speaking club','Научить танцу','Показать любимые места','Устроить кино-вечер','Фотографировать встречи','Пока просто приходить'],0);
+
+const steps=[...document.querySelectorAll('.step')],marks=[...document.querySelectorAll('#steps li')];
+const back=document.getElementById('back'),next=document.getElementById('next'),send=document.getElementById('send'),err=document.getElementById('err');
+let s=0;
+const show=()=>{steps.forEach((el,i)=>el.hidden=i!==s);marks.forEach((m,i)=>{m.classList.toggle('done',i<s);if(i===s)m.setAttribute('aria-current','step');else m.removeAttribute('aria-current')});back.hidden=s===0;next.hidden=s===2;send.hidden=s!==2;err.hidden=true};
+const val=id=>document.getElementById(id).value.trim();
+const flag=(id,bad)=>{const el=document.getElementById(id);if(bad)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid');return bad};
+const check=()=>{
+  if(s===0){const b=[flag('nm',!val('nm')),flag('age',!val('age')),flag('tg',!/^@?[A-Za-z0-9_]{5,32}$/.test(val('tg')))];if(b.some(Boolean)){err.textContent=b[2]&&!b[0]&&!b[1]?'Проверь ник в Телеграме: латиница, цифры и _, от 5 символов.':'Заполни имя, возраст и ник в Телеграме.';return false}}
+  if(s===1&&!likes().length){err.textContent='Выбери хотя бы одно, что тебе интересно.';return false}
+  if(s===2&&!(document.getElementById('c1').checked&&document.getElementById('c2').checked)){err.textContent='Нужны обе отметки: согласие на обработку данных и правила клуба.';return false}
+  return true;
+};
+next.addEventListener('click',()=>{if(!check()){err.hidden=false;return}s++;show()});
+back.addEventListener('click',()=>{s--;show()});
+const form=document.getElementById('form'),done=document.getElementById('done');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!check()){err.hidden=false;return}
+  const t=TIERS.find(x=>x.id===tier);
+  done.innerHTML='<h3></h3><dl></dl><p class="ok">Это макет сайта: заявка никуда не отправлена и нигде не сохранена. В рабочей версии она уйдёт в Телеграм-бот клуба.</p><button class="btn line sm" type="button" id="again">Заполнить заново</button>';
+  done.querySelector('h3').textContent=`Заявка готова, ${val('nm')}!`;
+  const dl=done.querySelector('dl');
+  [['Возраст',val('age')],['В Москве',val('since')],['Метро',val('metro')||'—'],['Телеграм','@'+val('tg').replace(/^@/,'')],['Интересно',likes().join(', ')],['Могу привнести',give().join(', ')||'—'],['Формат',`${t.n}, ${t.p}`]].forEach(([k,v])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;dl.append(dt,dd)});
+  form.hidden=true;done.hidden=false;
+  done.querySelector('#again').addEventListener('click',()=>{form.reset();s=0;show();form.hidden=false;done.hidden=true});
+});
+show();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Афиша — Блеск</title>
+<meta name="claude:search" content="Афиша встреч клуба «Блеск» в Москве: знакомства в кафе, танцы и тусовки, книжный и speaking club, музеи и кино с декабря по март — встречи придумывают сами участницы. Фильтры по месяцу и типу, билеты с метро, хозяйкой встречи и ценой по подписке или для гостьи, регулярные клубы и правила записи.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.filters{display:grid;gap:12px;margin-bottom:8px}
+.month{font:var(--fdw) clamp(28px,3vw,38px) var(--fd);color:var(--pri);margin:40px 0 4px}
+.month:first-child{margin-top:12px}
+.booked{font-size:14px;color:var(--pri);max-width:15em;margin:8px 0 0;text-align:left}
+.clubs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.club{background:var(--paper);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--sh)}
+.club dl{margin:8px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:15px}
+.club dt{color:var(--mute)}
+.club dd{margin:0}
+.rl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:start}
+.rl ul{margin:0;padding:0;list-style:none}
+.rl li{border-top:1px solid var(--line);padding:14px 0}
+.rl li b{display:block;font:var(--fdw) 21px/1.25 var(--fd)}
+@media(max-width:900px){.clubs,.rl{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="site-head"><nav class="nav" aria-label="Основное меню">
+  <a class="logo" href="index.html"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>Блеск</a>
+  <div class="links"><a href="afisha.html" aria-current="page">Афиша</a><a href="index.html#together">Как это устроено</a><a href="join.html">Участие</a><a href="index.html#faq">Вопросы</a></div>
+  <a class="btn sm" href="join.html#apply">Присоединиться</a>
+</nav></header>
+
+<section class="phero">
+  <div class="wrap">
+    <div><h1>Афиша встреч</h1><p class="lead">Встречи придумывают сами участницы: знакомства в кафе, танцы и тусовки, книжный и speaking club, музеи и кино. С подпиской — просто записываешься, гостьей — 500 ₽ за встречу. Точный адрес присылаем в бот накануне.</p></div>
+    <div class="figs"><div><b>Каждую неделю</b>новые встречи</div><div><b>6–15</b>девушек на встрече</div></div>
+  </div>
+</section>
+
+<section class="band white" style="padding-top:clamp(32px,4vw,56px)">
+  <div class="wrap">
+    <div class="filters">
+      <div class="chips" id="months" role="group" aria-label="Месяц"></div>
+      <div class="chips" id="types" role="group" aria-label="Тип встречи"></div>
+    </div>
+    <div id="list" aria-live="polite"></div>
+    <p class="note">Даты, места и цены — пример для макета.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head2"><h2>Регулярные клубы</h2><p>Встречаются раз в две недели. Входят в подписку, гостьям — 500 ₽.</p></div>
+    <div class="clubs">
+      <div class="club"><h3>Книжный клуб</h3><p>Одна книга на месяц и спокойный разговор за кофе. Дочитать до конца не обязательно.</p><dl><dt>Когда</dt><dd>каждый второй четверг, 19:30</dd><dt>Где</dt><dd>м. Чистые пруды</dd><dt>Январь</dt><dd>Салли Руни, «Нормальные люди»</dd><dt>Ведёт</dt><dd>Аня</dd></dl></div>
+      <div class="club"><h3>Speaking club</h3><p>Болтаем на других языках за чаем. Уровень любой, главное — не бояться ошибаться.</p><dl><dt>Когда</dt><dd>четверг через неделю, 19:30</dd><dt>Где</dt><dd>м. Арбатская</dd><dt>Языки</dt><dd>английский, французский, турецкий</dd><dt>Ведут</dt><dd>Мадина и Полина</dd></dl></div>
+      <div class="club"><h3>Кино-клуб</h3><p>Фильм выбираем голосованием в чате, смотрим вместе и обсуждаем до ночи.</p><dl><dt>Когда</dt><dd>выходные, раз в две недели</dd><dt>Где</dt><dd>м. Пушкинская</dd><dt>С собой</dt><dd>плед по желанию</dd><dt>Ведёт</dt><dd>Вика</dd></dl></div>
+    </div>
+    <p class="note">Имена и расписание — пример для макета.</p>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap rl">
+    <h2>Как записаться</h2>
+    <ul>
+      <li><b>Запись — в Телеграм-боте</b>С подпиской просто записываешься. Гостьей оплачиваешь 500 ₽ и получаешь подтверждение.</li>
+      <li><b>Адрес — накануне</b>Точное место приходит в бот за день до встречи. Так спокойнее всем.</li>
+      <li><b>Мест не осталось — лист ожидания</b>Если кто-то отменяет запись, место сразу переходит следующей.</li>
+      <li><b>Не получается прийти — отмени за 24 часа</b>Гостевой взнос вернём или перенесём на другую встречу.</li>
+      <li><b>Хочешь свою встречу?</b>Предложи идею в чате клуба. После голосования она появится в афише, а ты станешь её хозяйкой.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap cta">
+    <div><h2>С подпиской все встречи — твои</h2><p>990 ₽ в месяц: закрытый чат, голосования и все встречи из афиши. Доплата только за материалы на мастер-классах.</p></div>
+    <div class="btns"><a class="btn light" href="join.html#apply">Оформить подписку</a></div>
+  </div>
+</section>
+
+<footer class="site-foot"><div class="bigmark" aria-hidden="true">Блеск<svg viewBox="0 0 24 24"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg></div><div class="cols">
+  <div><a class="logo" href="index.html"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12 17 13 13 17 12 24 11 17 7 13 0 12 7 11 11 7 12 0Z"/></svg>Блеск</a><p>Клуб для девушек в Москве: встречи, танцы, книги, кино и новые подруги.</p></div>
+  <nav aria-label="Клуб"><b>Клуб</b><a href="afisha.html">Афиша</a><a href="join.html">Участие</a><a href="index.html#faq">Вопросы</a></nav>
+  <nav aria-label="Сотрудничество"><b>Сотрудничество</b><a href="index.html#partners">Партнёры клуба</a><a href="venues.html">Для кафе, студий и школ</a><a href="privacy.html">Обработка персональных данных</a></nav>
+  <nav aria-label="Связь"><b>Связь</b><span>Телеграм-бот клуба</span><span>Канал в Телеграме</span><span>ВКонтакте</span></nav>
+</div><div class="legal"><span>© 2026 Блеск · Москва</span><span>Только для совершеннолетних, 18+</span></div></footer>
+
+<script src="site.js"></script>
+<script src="data.js"></script>
+<script>
+{
+const U=window.SPLU,D=window.SPL||{events:[],types:[]},E=D.events;
+const months=[...new Set(E.map(e=>e.mo))];
+let mo='Все',ty=location.hash==='#dance'?D.dance:'Все';
+const booked=new Set();
+const mEl=document.getElementById('months'),tEl=document.getElementById('types'),list=document.getElementById('list');
+const row=(e,i)=>U.ticket(e,{btn:false,extra:booked.has(i)?'<p class="booked">Это макет: в рабочей версии откроется запись в Телеграм-боте.</p>':`<button class="btn sm" type="button" data-i="${i}">Записаться</button>`});
+const chips=(el,items,cur,key)=>{el.innerHTML=['Все',...items].map(x=>`<button type="button" data-${key}="${x}" aria-pressed="${x===cur}">${x}</button>`).join('')};
+const render=()=>{
+  chips(mEl,months,mo,'mo');chips(tEl,D.types,ty,'ty');
+  const html=months.filter(m=>mo==='Все'||m===mo).map(m=>{
+    const items=E.map((e,i)=>[e,i]).filter(([e])=>e.mo===m&&(ty==='Все'||e.ty===ty));
+    return items.length?`<h2 class="month">${m}</h2>${items.map(([e,i])=>row(e,i)).join('')}`:'';
+  }).join('');
+  list.innerHTML=html||'<p class="note">Таких встреч в этом месяце пока нет. Загляни в другой месяц или выбери «Все».</p>';
+};
+mEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mo=b.dataset.mo;render()});
+tEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ty=b.dataset.ty;render()});
+list.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;booked.add(+b.dataset.i);render()});
+render();
+}
+</script>
+</body>
+</html>
