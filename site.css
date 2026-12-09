@@ -397,3 +397,22 @@ table{font-size:14px}th,td{padding:10px 6px}thead th{font-size:17px}
 @media(max-width:480px){.board{grid-template-columns:minmax(0,1fr)}}
 .calm{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
 .calm span{font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:7px 14px}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+.roles>div{background:var(--paper);border-radius:var(--r);padding:20px 22px;box-shadow:var(--sh)}
+.roles b{display:block;font:var(--fdw) 21px/1.2 var(--fd);color:var(--pri);margin-bottom:6px}
+.roles p{margin:0;font-size:15px}
+.spa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.spa-art svg{display:block;width:100%;height:auto;border-radius:32px;box-shadow:var(--sh);transform:rotate(-1.5deg);transition:transform .4s}
+.spa-art svg:hover{transform:rotate(0)}
+.spa-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.spa-list li{background:var(--paper);border-radius:18px;padding:12px 16px;box-shadow:var(--sh);display:grid;grid-template-columns:3.6em minmax(0,1fr) auto;gap:2px 14px;align-items:center}
+.spa-list .d{grid-row:1/3;font:600 28px/1 var(--fd);color:var(--pri);text-align:center}
+.spa-list .d small{display:block;font:700 13px var(--ft);color:var(--mute)}
+.spa-list b{font-size:16px}
+.spa-list span{font-size:14px;color:var(--mute)}
+.spa-list em{grid-row:1/3;grid-column:3;font:var(--fdw) 20px var(--fd);font-style:normal;white-space:nowrap}
+.spa-list li.spa-n{display:block;background:none;box-shadow:none;padding:2px 4px}
+.math{margin-top:18px;background:var(--paper);border-radius:18px;padding:16px 20px;box-shadow:var(--sh);display:flex;gap:8px 28px;flex-wrap:wrap;align-items:baseline}
+.math b{font:var(--fdw) 22px var(--fd);color:var(--pri);white-space:nowrap}
+@media(max-width:900px){.roles,.spa{grid-template-columns:minmax(0,1fr)}.spa-art{max-width:460px}}
+@media(max-width:480px){.spa-list li{grid-template-columns:3.2em minmax(0,1fr)}.spa-list em{grid-row:auto;grid-column:2}}
