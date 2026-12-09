@@ -6,7 +6,7 @@
 window.SPL={
   sub:1500,
   guest:700,
-  links:{bridge:''},
+  links:{bridge:'https://bridge-to-the-world.com/ru'},
   types:['Танцы и вечеринки','Знакомства в кафе','Книжный и speaking','Кино','Музеи и прогулки','Мастер-классы','Спа-выезды'],
   dance:'Танцы и вечеринки',
   events:[
